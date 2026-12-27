@@ -1,0 +1,3 @@
+60783f3ec9ebce9e81249d1ff1f15aac6ade3f32db69cee277c2221e164a6828  AI-Blackbox.zip
+f9b9a71c0828d5ef2c89f170471ef2e2bedb948ab030ef1c2cbd338d62f54051  AI-Blackbox-Setup.exe
+8a89051060fb35fea820a3a4e0de51cf24a191b336b9415f81ceeb4411465206  recommendations.json

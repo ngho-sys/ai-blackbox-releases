@@ -1,0 +1,77 @@
+{
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-27",
+    "items":  [
+                  {
+                      "id":  "context-mode",
+                      "title":  "Context Mode MCP (긴 출력·로그 압축)",
+                      "kind":  "mcp",
+                      "triggers":  [
+                                       "context_heavy"
+                                   ],
+                      "detect":  {
+                                     "skillDir":  "context-mode",
+                                     "mcpId":  "context_mode"
+                                 },
+                      "summary":  "긴 파일·명령 출력 전체 대신 필요한 요약만 컨텍스트에 남겨 한도 누수를 줄여요.",
+                      "officialSource":  "공식 출처 · Context Mode MCP (github.com/mksglu/context-mode · 자동 설치 안 함)",
+                      "permission":  "필요 권한 · 로컬 명령·파일 읽기(로컬 샌드박스 요약 · 외부 전송 없음)",
+                      "url":  "https://github.com/mksglu/context-mode",
+                      "invokePrompt":  "긴 파일이나 명령 출력은 전체를 붙여넣지 말고 Context Mode MCP로 필요한 결과만 요약해서 진행해 줘.",
+                      "installPrompt":  "Context Mode MCP(https://github.com/mksglu/context-mode)를 이 환경에 연결하는 방법과 필요한 설정을 단계별로 알려줘."
+                  },
+                  {
+                      "id":  "rework-guard",
+                      "title":  "최소 변경·사전 검증 규칙 (ponytail)",
+                      "kind":  "skill",
+                      "triggers":  [
+                                       "rework",
+                                       "failures"
+                                   ],
+                      "detect":  {
+                                     "skillDir":  "ponytail"
+                                 },
+                      "summary":  "수정 범위·영향·검증을 먼저 확인하고 최소 diff로 고쳐 반복 재작업을 줄여요.",
+                      "officialSource":  "공식 출처 · ponytail (github.com/DietrichGebert/ponytail · 자동 설치 안 함)",
+                      "permission":  "필요 권한 · 추가 권한 없음 (대화 시작 시 작업 규칙 지시문으로 적용)",
+                      "url":  "https://github.com/DietrichGebert/ponytail",
+                      "invokePrompt":  "바로 코드를 고치지 말고 수정할 파일·예상 영향·검증 방법 3줄을 먼저 확인한 뒤, 가장 작은 범위로 한 번에 고쳐 줘.",
+                      "installPrompt":  "ponytail 스킬(https://github.com/DietrichGebert/ponytail) 설치 방법과 적용 방식을 알려줘."
+                  },
+                  {
+                      "id":  "impeccable",
+                      "title":  "화면·접근성 점검 스킬 (impeccable)",
+                      "kind":  "skill",
+                      "triggers":  [
+                                       "ui"
+                                   ],
+                      "detect":  {
+                                     "skillDir":  "impeccable"
+                                 },
+                      "summary":  "화면 구성·여백·타이포·접근성을 기준에 맞춰 점검하고 정리해요.",
+                      "officialSource":  "공식 출처 · impeccable (github.com/pbakaus/impeccable · 자동 설치 안 함)",
+                      "permission":  "필요 권한 · 화면·스타일 파일 읽기 및 수정 제안",
+                      "url":  "https://github.com/pbakaus/impeccable",
+                      "invokePrompt":  "{prefix}impeccable 화면 구성과 여백, 접근성을 점검해 줘.",
+                      "installPrompt":  "impeccable 스킬(https://github.com/pbakaus/impeccable)을 이 에이전트에 설치하는 방법을 알려줘."
+                  },
+                  {
+                      "id":  "chrome-devtools",
+                      "title":  "화면 자동 점검 MCP (Chrome DevTools MCP)",
+                      "kind":  "mcp",
+                      "triggers":  [
+                                       "images"
+                                   ],
+                      "detect":  {
+                                     "skillDir":  "chrome-devtools",
+                                     "mcpId":  "chrome_devtools"
+                                 },
+                      "summary":  "로컬 브라우저 화면과 네트워크·콘솔을 직접 확인해 반복 캡처 확인을 줄여요.",
+                      "officialSource":  "공식 출처 · Chrome DevTools MCP (github.com/ChromeDevTools/chrome-devtools-mcp · 자동 설치 안 함)",
+                      "permission":  "필요 권한 · 로컬 브라우저 화면 읽기·클릭(외부 계정 접근 없음)",
+                      "url":  "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+                      "invokePrompt":  "Chrome DevTools MCP로 현재 화면의 레이아웃과 콘솔 오류를 직접 확인해 줘.",
+                      "installPrompt":  "Chrome DevTools MCP(https://github.com/ChromeDevTools/chrome-devtools-mcp) 연결 방법과 설정 예시를 알려줘."
+                  }
+              ]
+}
