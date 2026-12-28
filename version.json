@@ -1,1 +1,1 @@
-{"version":"6.2.0","url":"https://raw.githubusercontent.com/ngho-sys/ai-blackbox-releases/main/AI-Blackbox.zip","sha256":"9f93b154eea60a447549564ad42f0244f82792463db7ad0988891eca9c6908fc","notes":"v6.2 0원 로컬 BM25 미사용 스킬 추천·복사 버튼 · 최근 30일 효자 TOP3/먼지 스킬 리포트 · share-mask 완전 연동","publishedAt":"2026-12-28"}
+{"version":"6.3.0","url":"https://raw.githubusercontent.com/ngho-sys/ai-blackbox-releases/main/AI-Blackbox.zip","sha256":"c755b83bd7ebd8e57ed4cabecdbfac34de1c081d57f5a48cf0fd517c426c6e93","notes":"v6.3 사이드바 에이전트 탭 꾹 눌러 드래그 정렬 · Alt+↑/↓ · 순서 영구 저장","publishedAt":"2026-12-28"}
